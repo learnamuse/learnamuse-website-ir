@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/3j4gl8lyuv37d.css","style"]
+:HL["/_next/static/media/3146272aa7a4924e-s.p.21se6xk6bxqs6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/413d8ff922cbc3a2-s.p.2avnhkksosb5d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"maliheh-nourizadeh","s":[]},"h":65632,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"course","t":"d","k":"aitoolbox","s":[]},"h":196704,"c":"$Q4"}]]
+2:[["children",{"s":"certificates","h":131136,"c":"$Q3"}]]
+1:[["children",{"s":"(fa)","h":131120,"c":"$Q2"}]]
+0:{"b":"XKHReL0HyBWXT7uPA0PHv","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

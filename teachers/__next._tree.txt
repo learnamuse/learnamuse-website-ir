@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/3j4gl8lyuv37d.css","style"]
+:HL["/_next/static/media/3146272aa7a4924e-s.p.21se6xk6bxqs6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/413d8ff922cbc3a2-s.p.2avnhkksosb5d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/334j8-h6tdjju.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"teachers","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(fa)","h":48,"c":"$Q2"}]]
+0:{"b":"XKHReL0HyBWXT7uPA0PHv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
